@@ -10,19 +10,22 @@ Meeting".
 
 ## The idea
 
-Everyone has clicked "accept" on a calendar invite the way they click
-through terms and conditions: instantly, confidently, and without
-reading a word of it. The excuse owns up to exactly that habit, which
-makes it funnier than blaming traffic and more honest than blaming the
-reminder that never fired.
+The reminder did fire. That is the honest part, and it is also the
+setup: everybody has negotiated with a reminder, promised it five more
+minutes, and then looked up in a different hour. The excuse lets that
+small bargain escalate into accidental time travel, so the confession
+and the punchline arrive in the same breath.
 
 The line itself:
 
-> Sorry, I treated the calendar invite like a terms-and-conditions
-> page: I accepted it without reading a single word.
+> Sorry, I saw the reminder, said 'five more minutes,' and accidentally
+> time-traveled past the meeting.
 
-Eighteen words, one sentence, and sayable in a doorway without
-stumbling — which is where this kind of apology really happens.
+Fifteen words, one sentence, and sayable in a doorway without
+stumbling — which is where this kind of apology really happens. An
+earlier draft blamed an unread calendar invite; a strict second review
+called that comparison too easy to guess, so the reminder bargain took
+its place.
 
 ## Run it
 

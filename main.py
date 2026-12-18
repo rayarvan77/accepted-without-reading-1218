@@ -1,17 +1,18 @@
 """One excuse, delivered exactly as an employee might say it.
 
-The joke is built on a habit everyone recognises: accepting a calendar
-invite the way people accept terms and conditions, with total confidence
-and zero reading. The apology stays short enough to say out loud in a
-doorway, which is where excuses like this actually get delivered.
+Everyone has bargained with a reminder: five more minutes, then I will
+move. The joke takes that tiny, familiar negotiation and lets it escalate
+into accidental time travel, so the apology confesses the real cause
+while still landing as a punchline. It stays short enough to say out
+loud in a doorway, which is where excuses like this actually happen.
 """
 
 import os
 from pathlib import Path
 
 EXCUSE = (
-    "Sorry, I treated the calendar invite like a terms-and-conditions "
-    "page: I accepted it without reading a single word."
+    "Sorry, I saw the reminder, said 'five more minutes,' and "
+    "accidentally time-traveled past the meeting."
 )
 
 
